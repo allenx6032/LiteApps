@@ -1,0 +1,12 @@
+/build
+/gradle-build
+/gradle
+/release
+/debug
+/.gradle
+/.idea
+dependencies.gradle
+local.properties
+connect.bat
+*.log
+*.txt
